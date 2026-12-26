@@ -44,4 +44,4 @@ B.Tech — Artificial Intelligence & Data Science, Dr. N.G.P. Institute of Techn
 
 ---
 
-*Building useful, reliable AI systems, one practical problem at a time.*
+*Building useful, reliable Everyday Use AI systems, one practical problem at a time.*
